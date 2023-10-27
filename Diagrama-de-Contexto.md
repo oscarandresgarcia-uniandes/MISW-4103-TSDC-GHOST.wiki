@@ -1,1 +1,1 @@
-<img width="1801" alt="diagrama-contexto-ghost-v1" src="https://github.com/oscarandresgarcia-uniandes/MISW-4103-TSDC-GHOST/assets/142249468/9c8d0ca6-9d6c-4263-be2c-3e0ddde52302">
+<img width="1800" alt="diagrama-conexto-ghost-cms-v1" src="https://github.com/oscarandresgarcia-uniandes/MISW-4103-TSDC-GHOST/assets/142249468/6c5f3f60-82dc-469f-a0f0-f0b21a5553c1">
