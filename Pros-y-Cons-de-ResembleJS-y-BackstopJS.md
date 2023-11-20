@@ -6,8 +6,10 @@ A continuación se describen los principales pros y contras al utilizar las herr
 | ResembleJS     |Una vez instalada, es muy fácil de implementar. Tan solo requiere llamar una función que acepta 2 paths para generar la comparación| Es muy dispendioso instalar la herramienta en computadores nuevos como Mac con procesador Silicon                                       |
 |ResembleJS|Genera imágenes con buena calidad y tamaño relativamente pequeño|Se apoya en la libreria canvas, la cual no tiene soporte para todos los procesadores y toca generar un build adicional con brew|
 |ResembleJS|Ejecución rápida|
-|BackstopJS| |
-|BackstopJS| |
-
+|BackstopJS|Pruebas de regresión visual: Backstop.js permite realizar pruebas automatizadas de regresión visual para detectar cambios no deseados en la interfaz gráfica de un sitio web después de realizar modificaciones. |Curva de aprendizaje: Para aquellos que no tienen experiencia previa en herramientas de pruebas de regresión visual o en la línea de comandos, Backstop.js puede tener una curva de aprendizaje inicial.|
+|BackstopJS|Fácil integración: Es relativamente fácil integrar Backstop.js en los flujos de trabajo de desarrollo existentes, ya que puede funcionar con múltiples herramientas y sistemas de control de versiones. |Configuración inicial: Configurar Backstop.js para que funcione de manera óptima puede requerir tiempo y esfuerzo, especialmente al definir correctamente los escenarios de prueba y los ajustes de comparación|
+|BackstopJS|Configuración flexible: Ofrece una configuración flexible que permite definir diferentes escenarios de prueba, configuraciones de viewport y ajustes de comparación para adaptarse a las necesidades específicas del proyecto. |Dependencia del entorno: Las pruebas de regresión visual a menudo pueden ser sensibles al entorno, como diferencias en sistemas operativos, navegadores y configuraciones de pantalla, lo que puede resultar en falsos positivos.|
+|BackstopJS|Informes detallados: Genera informes detallados después de cada prueba, lo que facilita la identificación y el análisis de las diferencias visuales detectadas. |Mantenimiento continuo: Las pruebas de regresión visual requieren un mantenimiento constante a medida que el sitio web evoluciona, lo que implica actualizar escenarios de prueba y ajustar configuraciones.|
+|BackstopJS|Automatización: Permite la automatización de pruebas de regresión visual, lo que ahorra tiempo y esfuerzo en la detección de posibles problemas. |
 
 
