@@ -1,1 +1,1 @@
-** Listado de escenatios y estrategias de generación de datos
+**Listado de escenatios y estrategias de generación de datos
