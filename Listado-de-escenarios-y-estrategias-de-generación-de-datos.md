@@ -1,3 +1,8 @@
+## Descripción de la estrategia utilizada
+Para esta iteración del proyecto se definió que el equipo seguiría haciendo uso de las herramientas Cypress y Kraken para la ejecución de las pruebas. Las pruebas realizadas en iteraciones anteriores ya utilizaban una generación de datos aleatorios, por lo que para esta nueva entrega se definieron nuevos escenarios a probar que incluyen tanto prueba de nuevas funcionalidades como validación de datos en la aplicación. Se hizo uso de la herramienta Mockaroo para la generación de datos pseudo aleatorios, y para el pool de pruebas a-priori se generó un archivo JSON basado en la estructura de datos de Mockaroo. A continuación se listan todos los escenarios de prueba así como su correspondiente estrategia de creación de datos y las herramientas que fueron utilizadas en cada una.
+
+
+
 | #   | ESCENARIOS DE PRUEBA                                                                                                   | ESTRATEGIA                                | HERRAMIENTA | HERRAMIENTA GENERACIÓN |
 | --- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ----------- | ---------------------- |
 | 1   | Editar el branding del sitio - exitoso                                                                                 | Escenario aleatorio                       | Cypress     | Faker                  |
